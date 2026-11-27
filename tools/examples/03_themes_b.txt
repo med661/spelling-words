@@ -1,0 +1,226 @@
+domestic|Dogs and cats are domestic animals.
+endangered|The tiger is an endangered species.
+predator|The lion is a powerful predator.
+mammal|A whale is a mammal, not a fish.
+reptile|A snake is a reptile.
+insect|Bees are an important insect for farming.
+livestock|Farmers must protect their livestock in winter.
+extinct|Dinosaurs became extinct millions of years ago.
+migration|The migration of birds begins in autumn.
+creature|The deep sea is home to strange creatures.
+museum|The museum is free on Sundays.
+gallery|The gallery has a collection of modern paintings.
+sculpture|The sculpture in the square is made of bronze.
+painting|This painting was made in the seventeenth century.
+orchestra|The orchestra played to a full hall.
+concert|We bought tickets for the concert.
+theatre|The theatre is showing a new play.
+performance|The actor gave an outstanding performance.
+creative|Children need creative activities at school.
+exhibition|The exhibition attracted thousands of visitors.
+police|The police arrived within five minutes.
+theft|Theft from shops has increased.
+burglar|A burglar broke into the house at night.
+witness|A witness saw the accident.
+evidence|There was no evidence against him.
+prison|He spent two years in prison.
+lawyer|She works as a lawyer in the city.
+victim|The victim of the robbery was not hurt.
+arrest|Police made an arrest this morning.
+sentence|The judge gave him a short sentence.
+ingredient|Flour is the main ingredient in bread.
+cuisine|Italian cuisine is popular around the world.
+recipe|This recipe takes about twenty minutes.
+appetite|The long walk gave us a big appetite.
+vegetarian|My sister is a vegetarian.
+restaurant|We booked a table at a restaurant.
+delicious|The soup was delicious.
+breakfast|I usually eat breakfast at seven.
+beverage|Hot beverages are served in the cafe.
+seafood|The town is famous for its fresh seafood.
+export|The country's main export is coffee.
+import|The company will import cars from Japan.
+international|She works for an international company.
+multinational|A multinational company opened an office in our city.
+cooperation|Cooperation between countries can reduce pollution.
+tariff|A new tariff was placed on imported steel.
+globalisation|Globalisation has changed the way we shop.
+developing|Many developing countries need more schools.
+partnership|The two firms formed a partnership.
+regulation|New regulation limits the use of plastic bags.
+apartment|They rent a small apartment near the station.
+neighbourhood|It is a friendly neighbourhood with many parks.
+suburb|They live in a quiet suburb outside the city.
+mortgage|They took out a mortgage to buy their first home.
+landlord|The landlord raised the rent.
+tenant|Each tenant must pay rent on the first of the month.
+furniture|The flat comes with all the furniture.
+skyscraper|The new skyscraper is the tallest in the city.
+traffic|Traffic is heavy at rush hour.
+congestion|Congestion in the city centre wastes time.
+translate|Can you translate this sentence into English?
+pronunciation|My teacher helped me improve my pronunciation.
+accent|He speaks English with a strong accent.
+dialect|People in the north speak a different dialect.
+bilingual|She was raised in a bilingual family.
+fluent|He is fluent in three languages.
+gesture|A smile is a friendly gesture.
+conversation|We had a long conversation about our plans.
+expression|The expression on her face showed surprise.
+alphabet|The English alphabet has twenty-six letters.
+newspaper|My father reads a newspaper every morning.
+advertisement|I saw an advertisement for the course online.
+broadcast|The match will be broadcast live.
+journalist|The journalist interviewed the mayor.
+celebrity|Some celebrity endorsements are paid for.
+headline|The headline caught my attention.
+documentary|We watched a documentary about oceans.
+publicity|The festival received a lot of publicity.
+subscribe|Many people subscribe to online streaming services.
+entertainment|Films are a popular form of entertainment.
+budget|We have a limited budget for the trip.
+savings|He spent all his savings on a car.
+expensive|Housing in the capital is very expensive.
+discount|Students receive a ten per cent discount.
+purchase|Keep your receipt as proof of purchase.
+receipt|Please keep the receipt in case you need a refund.
+bargain|The shoes were a real bargain.
+debt|Many students leave university with a large debt.
+invest|It is wise to invest money in your education.
+afford|Not everyone can afford a private tutor.
+memorable|It was the most memorable holiday of my life.
+ancient|We visited an ancient temple.
+monument|The monument honours those who died in the war.
+impressive|The view from the top was impressive.
+crowded|The train was crowded in the morning.
+peaceful|We enjoyed a peaceful weekend in the mountains.
+famous|Paris is famous for its art and food.
+unusual|It is unusual to see snow in April.
+remarkable|She made remarkable progress in three months.
+countryside|I prefer the countryside to the city.
+memory|I have a good memory for faces.
+motivation|Clear goals give students motivation.
+personality|She has a warm and friendly personality.
+habit|Reading before bed is a good habit.
+emotion|She could not hide her emotion.
+anxiety|Exams can cause anxiety.
+attitude|A positive attitude helps you learn.
+confidence|Practice gives you confidence in speaking.
+concentrate|It is hard to concentrate in a noisy room.
+intelligence|Intelligence is not the only key to success.
+experiment|The students carried out an experiment.
+discovery|The discovery of penicillin saved millions of lives.
+scientist|The scientist presented her research.
+theory|Einstein developed the theory of relativity.
+planet|Mars is the fourth planet from the sun.
+galaxy|Our galaxy contains billions of stars.
+gravity|Gravity keeps us on the ground.
+microscope|You need a microscope to see bacteria.
+chemical|The factory uses dangerous chemicals.
+evolution|The theory of evolution explains how species change.
+tournament|He won the tennis tournament.
+athlete|The athlete trains every morning.
+competition|There is strong competition for places on the team.
+champion|She became the world champion at nineteen.
+stadium|The stadium holds fifty thousand fans.
+referee|The referee blew the whistle.
+coach|The coach praised the team after the match.
+victory|The victory made the fans very happy.
+hobby|My hobby is painting.
+spectator|Every spectator cheered when the team scored.
+forecast|The forecast says it will rain tomorrow.
+humid|It is hot and humid in the summer.
+thunderstorm|A thunderstorm cancelled the outdoor concert.
+blizzard|A blizzard closed the roads.
+freezing|It was freezing outside.
+sunshine|We enjoyed a week of sunshine.
+rainfall|Annual rainfall is low in the desert.
+season|Autumn is my favourite season.
+breeze|A cool breeze came from the sea.
+cloudy|It was cloudy all afternoon.
+parliament|Parliament voted on the new law.
+politician|The politician promised to lower taxes.
+policy|The government's education policy has changed.
+minister|The minister announced a new health plan.
+president|The president spoke to the nation.
+constitution|The constitution protects basic rights.
+legislation|New legislation will protect workers.
+campaign|The campaign encouraged people to recycle.
+candidate|Each candidate gave a short speech.
+taxation|Fair taxation is important for public services.
+corruption|The government has promised to fight corruption.
+reform|The reform of the education system took five years.
+however|The test was hard; however, I passed.
+nevertheless|It was raining; nevertheless, we went for a walk.
+although|Although it was late, we kept studying.
+moreover|The course is cheap; moreover, it is very useful.
+furthermore|Cars cause pollution. Furthermore, they cause traffic jams.
+consequently|He did not study; consequently, he failed.
+therefore|The roads were closed; therefore, we took the train.
+meanwhile|Some people prefer cities; meanwhile, others like the countryside.
+otherwise|Leave now; otherwise, you will miss the bus.
+despite|Despite the rain, the match went ahead.
+argue|Some people argue that homework is unnecessary.
+claim|Many advertisers claim their products are healthy.
+suggest|The results suggest that sleep improves memory.
+assume|We cannot assume that everyone has a computer.
+conclude|After reading the data, we can conclude that sales are rising.
+perspective|From my perspective, online learning is convenient.
+essential|Clean water is essential for health.
+beneficial|Exercise is beneficial for mental health.
+controversial|The proposal is highly controversial.
+crucial|Early education is crucial for development.
+impact|Social media has a big impact on teenagers.
+issue|Climate change is a global issue.
+awareness|The campaign raised awareness of recycling.
+measure|The government introduced measures to cut pollution.
+threat|Plastic is a serious threat to the oceans.
+factor|Cost is an important factor when choosing a university.
+decision|Choosing a career is a big decision.
+priority|Education should be a priority for every country.
+consequence|One consequence of the rise in prices is lower spending.
+concern|Public concern about pollution is growing.
+improvement|There was a clear improvement in her writing.
+achievement|Passing the test was a great achievement.
+requirement|Maths is a requirement for the course.
+nonetheless|The task was hard; nonetheless, he finished it.
+conversely|Cities are crowded; conversely, villages are quiet.
+subsequently|He studied law and subsequently became a judge.
+inevitably|Prices will inevitably rise if demand grows.
+arguably|He is arguably the best player in the world.
+predominantly|The audience was predominantly young.
+primarily|The course is aimed primarily at beginners.
+undoubtedly|Education is undoubtedly important.
+presumably|He is presumably still at work.
+ultimately|Ultimately, the choice is yours.
+alternatively|You can pay by card. Alternatively, you can pay in cash.
+phenomenon|Fast fashion is a recent phenomenon.
+dilemma|She faced a dilemma between work and study.
+implication|The report discusses the implications of the new law.
+consensus|There is a consensus that exercise is healthy.
+criterion|Each essay is marked against four criteria.
+prospect|The job offers good prospects.
+incentive|Lower prices are an incentive to buy more.
+initiative|The city launched a new recycling initiative.
+obstacle|The main obstacle to success is a lack of time.
+outcome|The outcome of the election surprised everyone.
+enhance|Music can enhance your mood.
+alleviate|New roads may alleviate traffic problems.
+undermine|Too much homework can undermine motivation.
+hinder|Noise can hinder concentration.
+accelerate|Technology can accelerate learning.
+diminish|Interest in the topic began to diminish.
+exploit|Some companies exploit cheap labour.
+emphasise|The report emphasises the importance of sleep.
+prioritise|Students must prioritise their tasks.
+advocate|Many doctors advocate a healthy diet.
+inevitable|Change is inevitable.
+widespread|There is widespread concern about pollution.
+detrimental|Smoking is detrimental to health.
+sufficient|Is there sufficient time to finish the test?
+fundamental|Reading is a fundamental skill.
+contemporary|She likes contemporary music.
+unprecedented|The city saw unprecedented growth.
+vulnerable|Young children are vulnerable to infection.
+adequate|The salary is not adequate to live on.
+tremendous|We made tremendous progress this term.

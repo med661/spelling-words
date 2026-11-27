@@ -1,0 +1,226 @@
+parents|My parents taught me the value of hard work.
+sibling|I share a room with my younger sibling.
+grandparent|My grandparent lives in a small village.
+relative|I stayed with a relative while I studied in London.
+childhood|She had a happy childhood in the countryside.
+marriage|Marriage is no longer seen as essential by many young people.
+upbringing|His strict upbringing taught him to be disciplined.
+ancestor|My ancestor came to this country over two hundred years ago.
+invention|The invention of the telephone changed communication forever.
+internet|The internet makes it easy to find information quickly.
+software|The company develops software for schools.
+device|Most students own a mobile device.
+artificial|Artificial intelligence is used in many hospitals.
+digital|Digital skills are essential in the modern workplace.
+innovation|Innovation drives economic growth.
+automatic|The doors are automatic and open when you approach.
+exercise|Regular exercise reduces the risk of heart disease.
+medicine|Doctors prescribe medicine to treat infections.
+nutrition|Good nutrition is important for children.
+obesity|Obesity is a growing problem in many countries.
+stress|Too much stress can harm your health.
+symptom|A high temperature is a common symptom of flu.
+disease|Vaccines help prevent serious disease.
+healthy|Eating a healthy breakfast gives you energy.
+climate|Climate change is affecting farming around the world.
+recycle|Please recycle your plastic bottles.
+temperature|The average temperature rose by two degrees.
+renewable|Many countries are investing in renewable energy.
+conservation|Conservation projects protect rare animals.
+extinction|Habitat loss can lead to extinction.
+emission|The emission of carbon dioxide must be reduced.
+sustainable|We need more sustainable ways of farming.
+curriculum|The school curriculum includes art and music.
+scholarship|She won a scholarship to study abroad.
+graduate|He will graduate from university next summer.
+lecture|The lecture on marine biology lasted an hour.
+examination|The examination consists of four parts.
+qualification|A language qualification can help you get a job.
+literacy|Literacy rates have risen in recent years.
+discipline|Good discipline helps students concentrate.
+career|She hopes to build a career in medicine.
+salary|The salary for this position is competitive.
+colleague|I discussed the project with a colleague.
+manager|The manager organised a team meeting.
+profession|Teaching is a respected profession.
+promotion|He worked hard and earned a promotion.
+deadline|The deadline for the essay is Friday.
+unemployment|Unemployment fell for the third year in a row.
+passport|Remember to bring your passport to the test centre.
+tourism|Tourism brings money to small towns.
+destination|Paris is a popular holiday destination.
+journey|The journey to the airport took an hour.
+accommodation|The price includes accommodation and breakfast.
+luggage|Please keep your luggage with you at all times.
+souvenir|I bought a small souvenir for my sister.
+itinerary|Our itinerary includes three days in Rome.
+community|The local community raised money for the school.
+crime|Street crime has fallen in the last decade.
+poverty|Education can help people escape poverty.
+citizen|Every citizen has the right to vote.
+equality|Equality between men and women is important.
+culture|Travelling helps you learn about other cultures.
+minority|A small minority of students disagreed.
+immigration|Immigration has made the city more diverse.
+elderly|Many elderly people live alone.
+adolescent|An adolescent needs plenty of sleep.
+guardian|Her guardian signed the permission form.
+acquaintance|He is an acquaintance, not a close friend.
+toddler|The toddler took her first steps today.
+inherit|She will inherit the family farm.
+reunion|We held a family reunion last summer.
+loneliness|Loneliness is a problem for many older people.
+engineer|My brother is a civil engineer.
+electronic|Electronic books are cheaper than printed ones.
+network|The company has a network of offices worldwide.
+database|All customer details are kept in a database.
+satellite|A satellite sends weather data to Earth.
+virtual|Virtual classes allow students to learn from home.
+electricity|The village now has electricity.
+breakthrough|Scientists announced a breakthrough in cancer research.
+fitness|Swimming improves your fitness.
+vitamin|Oranges are rich in vitamin C.
+surgery|He needed surgery on his knee.
+vaccine|A new vaccine was developed within a year.
+injury|The player missed the game because of an injury.
+allergy|She has an allergy to nuts.
+addiction|Phone addiction affects many teenagers.
+hospital|The hospital is open twenty-four hours a day.
+wildlife|The park protects local wildlife.
+ecosystem|Pollution can damage a fragile ecosystem.
+deforestation|Deforestation destroys the homes of many animals.
+drought|The drought ruined the harvest.
+habitat|Many birds lose their habitat when forests are cut down.
+fossil|Scientists found a fossil of a giant fish.
+landfill|Most household rubbish ends up in landfill.
+atmosphere|Gases trap heat in the atmosphere.
+assignment|I must finish my assignment by Monday.
+dissertation|She is writing her dissertation on climate policy.
+academic|Academic English is different from everyday English.
+vocabulary|Reading helps you build your vocabulary.
+grammar|Good grammar makes your writing clear.
+semester|The second semester starts in January.
+compulsory|Maths is compulsory for all students.
+bachelor|He has a bachelor's degree in engineering.
+employee|Each employee receives training in the first week.
+employer|My employer offers flexible working hours.
+interview|I have a job interview on Tuesday.
+vacancy|There is a vacancy for a receptionist.
+income|The average income in the region has risen.
+retirement|He is looking forward to his retirement.
+entrepreneur|The young entrepreneur started a small business.
+occupation|Please write your name and occupation on the form.
+tourist|Every tourist should respect local customs.
+airport|We arrived at the airport two hours early.
+departure|The departure of the train was delayed.
+reservation|I made a reservation for a table for four.
+currency|The local currency is the euro.
+adventure|The trip was a real adventure.
+excursion|We went on an excursion to the mountains.
+vehicle|Each vehicle must be checked every year.
+justice|The court must ensure justice for all.
+democracy|Democracy gives people a voice.
+election|The election will take place in May.
+violence|Violence in films may affect children.
+charity|She raised money for a charity.
+volunteer|I volunteer at the animal shelter on Sundays.
+discrimination|Discrimination at work is against the law.
+privacy|People should be able to protect their privacy online.
+decline|There was a steady decline in sales.
+steady|The number of visitors remained steady.
+gradually|Prices gradually rose over the decade.
+remain|Unemployment is likely to remain high.
+slightly|Sales fell slightly in April.
+trend|The graph shows an upward trend.
+figure|The figure for 2015 was 20 per cent.
+plateau|Sales reached a plateau in the final year.
+cousin|My cousin lives in Canada.
+spouse|Please bring your spouse to the meeting.
+descendant|She is a descendant of a famous writer.
+orphan|The orphan was raised by his aunt.
+affection|The children showed great affection for their teacher.
+companion|My dog is a loyal companion.
+argument|We had an argument about money.
+forgiveness|Forgiveness can repair a friendship.
+respect|Children should show respect to their elders.
+support|Family support is important in difficult times.
+gadget|He loves buying the latest gadget.
+laptop|I take my laptop to the library.
+smartphone|Almost every teenager owns a smartphone.
+keyboard|I use a wireless keyboard.
+browser|Open your browser and type the address.
+password|Choose a strong password for your account.
+download|You can download the app for free.
+wireless|The cafe offers wireless internet.
+operate|Only trained staff may operate the machine.
+machinery|Heavy machinery is used on the farm.
+ambulance|An ambulance arrived within minutes.
+dentist|I have an appointment with the dentist.
+pharmacy|You can buy this medicine at any pharmacy.
+recovery|His recovery after the operation was quick.
+infection|Wash your hands to prevent infection.
+therapy|Physical therapy helped her walk again.
+insomnia|Stress can cause insomnia.
+calories|Fast food is high in calories.
+protein|Fish and eggs are good sources of protein.
+balanced|A balanced diet is essential for children.
+rainforest|The Amazon rainforest is home to millions of species.
+glacier|The glacier is melting faster each year.
+erosion|Coastal erosion threatens many homes.
+flood|The flood forced hundreds of families to leave.
+volcano|The volcano erupted last night.
+earthquake|The earthquake damaged several buildings.
+biodiversity|Biodiversity is vital for a healthy planet.
+greenhouse|Tomatoes grow well in a greenhouse.
+recycling|Recycling saves energy and resources.
+energy|Solar energy is clean and renewable.
+scholar|The scholar spent years studying ancient texts.
+tuition|University tuition fees have increased.
+textbook|The textbook has a chapter on climate.
+certificate|You will receive a certificate when you finish the course.
+diploma|He holds a diploma in business studies.
+kindergarten|My daughter starts kindergarten in September.
+revision|Start your revision at least a month before the exam.
+syllabus|The syllabus covers four main topics.
+undergraduate|As an undergraduate, she studied history.
+laboratory|The students did experiments in the laboratory.
+wages|Wages in the industry have risen.
+overtime|Staff are paid extra for overtime.
+contract|She signed a two-year contract.
+resign|He decided to resign and start his own company.
+profit|The company made a large profit this year.
+customer|Every customer receives a free gift.
+industry|The tourism industry employs thousands of people.
+teamwork|Teamwork is the key to success.
+workload|Her workload increased after the merger.
+supervisor|My supervisor gave me useful feedback.
+sightseeing|We spent the day sightseeing in Rome.
+backpack|He carried a heavy backpack up the hill.
+customs|Customs officers checked our bags.
+passenger|Each passenger must show a ticket.
+timetable|Check the bus timetable before you leave.
+scenery|The scenery in the mountains is breathtaking.
+landscape|The landscape changes completely in winter.
+ticket|I booked a train ticket online.
+baggage|Baggage must be checked in at the desk.
+voyage|The voyage across the ocean took ten days.
+festival|The city holds a music festival every summer.
+ceremony|The graduation ceremony was held in the main hall.
+religion|Religion plays an important role in many societies.
+protest|Students organised a protest against the new fees.
+punishment|Some people believe punishment should be stricter.
+freedom|Freedom of speech is a basic right.
+prejudice|Education can reduce prejudice.
+welfare|The welfare of children must come first.
+diversity|The city is known for its cultural diversity.
+authority|Local authorities are responsible for rubbish collection.
+rapidly|The number of users grew rapidly.
+considerably|Prices rose considerably in the 1990s.
+sharply|The number of visitors dropped sharply in winter.
+substantial|There was a substantial increase in profit.
+illustrate|The graph helps illustrate the main trend.
+maximum|The maximum speed in town is thirty miles per hour.
+minimum|You need a minimum of six months' experience.
+steadily|The population grew steadily over the decade.
+overall|Overall, the figures show a clear rise.
+fraction|Only a fraction of the budget was spent.

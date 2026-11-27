@@ -1,0 +1,294 @@
+carnivore|The lion is a carnivore that hunts in groups.
+herbivore|A rabbit is a herbivore.
+nocturnal|Owls are nocturnal birds.
+hibernate|Bears hibernate during the winter.
+poultry|Chicken is the most common poultry.
+pollinate|Bees pollinate many crops.
+poaching|Poaching has reduced the number of elephants.
+sanctuary|The sanctuary looks after injured birds.
+offspring|The mother protects her offspring.
+parasite|A tick is a parasite that feeds on blood.
+instinct|Birds fly south by instinct.
+captivity|Some animals do not breed in captivity.
+wilderness|They spent a week in the wilderness.
+adapt|Animals must adapt to a changing climate.
+survival|The survival of the species is at risk.
+prey|The eagle spotted its prey from above.
+herd|A herd of cattle crossed the road.
+swarm|A swarm of bees flew over the garden.
+zoology|She studies zoology at university.
+veterinary|He wants to work in veterinary medicine.
+sketch|She made a quick sketch of the building.
+portrait|The portrait hangs in the main hall.
+masterpiece|The painting is regarded as a masterpiece.
+sculptor|The sculptor worked in stone.
+literature|He studies English literature at university.
+novel|I am reading a novel by a famous author.
+poetry|She enjoys reading poetry.
+author|The author signed copies of her book.
+audition|He had an audition for the school play.
+rehearsal|The rehearsal starts at six.
+choreography|The choreography of the show was excellent.
+instrument|She plays a musical instrument.
+melody|The melody was easy to remember.
+rhythm|The drums kept a steady rhythm.
+composer|The composer wrote the music in a week.
+cinema|We went to the cinema on Friday.
+animation|The animation was loved by children.
+costume|Each actor wore a colourful costume.
+applause|The singer received loud applause.
+heritage|The town has a rich cultural heritage.
+robbery|The bank robbery took place at night.
+murder|The murder shocked the whole town.
+fraud|He was found guilty of fraud.
+smuggling|Smuggling is a serious crime.
+suspect|Police questioned the suspect.
+detective|The detective examined the scene.
+court|The case will be heard in court.
+judge|The judge listened to both sides.
+jury|The jury found him not guilty.
+trial|The trial lasted three weeks.
+guilty|The court found him guilty.
+innocent|She says she is innocent.
+offence|Driving without a licence is an offence.
+vandalism|Vandalism costs the city a lot of money.
+shoplifting|Shoplifting is a problem in small shops.
+cybercrime|Cybercrime is rising every year.
+security|Airports have strict security.
+penalty|The penalty for speeding is a fine.
+rehabilitation|Rehabilitation helps prisoners find work.
+deter|Heavy fines may deter drivers from speeding.
+dessert|I had ice cream for dessert.
+nutrient|Vegetables are a good source of nutrients.
+organic|They sell organic fruit and vegetables.
+processed|Processed food often contains a lot of salt.
+spicy|I like spicy food.
+sweet|The tea was too sweet.
+flavour|The soup has a rich flavour.
+portion|The portion was too big for me.
+snack|I ate a snack before the lecture.
+menu|The menu includes many vegetarian dishes.
+takeaway|We ordered a takeaway on Friday night.
+fasting|Fasting is part of some religious traditions.
+grocery|I do my grocery shopping on Saturdays.
+harvest|The harvest was good this year.
+dairy|Dairy products contain calcium.
+cereal|I eat cereal for breakfast.
+ripe|The bananas are not ripe yet.
+chef|The chef prepared a special meal.
+digest|Some foods are hard to digest.
+hygiene|Good hygiene prevents the spread of disease.
+trade|Trade between the two countries has grown.
+commerce|Online commerce is growing quickly.
+exchange|Students can exchange ideas in class.
+supply|The supply of water is limited.
+demand|Demand for electric cars is rising.
+investment|Investment in schools will help the economy.
+embargo|The embargo on oil lasted two years.
+alliance|The two countries formed an alliance.
+diplomat|The diplomat met the minister.
+treaty|The countries signed a peace treaty.
+humanitarian|The charity gives humanitarian aid.
+refugee|The refugee found a new home abroad.
+sanctions|Sanctions were placed on the country.
+outsourcing|Outsourcing reduces costs for companies.
+inflation|Inflation makes everyday items more expensive.
+monopoly|The company has a monopoly in the region.
+competitor|Our main competitor lowered its prices.
+consumer|Consumers are buying more online.
+economic|The country faces economic problems.
+worldwide|The film was a success worldwide.
+residence|The president's official residence is in the capital.
+resident|Local residents complained about the noise.
+bungalow|They live in a small bungalow.
+cottage|We rented a cottage by the sea.
+basement|The basement is used for storage.
+balcony|We had breakfast on the balcony.
+kitchen|We cook dinner in the kitchen.
+bedroom|My bedroom looks out over the garden.
+decoration|The decoration of the room took two days.
+construction|The construction of the bridge took three years.
+architect|The architect designed a modern library.
+pavement|Please do not park on the pavement.
+district|They live in the business district.
+downtown|She works in a bank downtown.
+urban|Urban areas are often very noisy.
+rural|Rural schools often have fewer students.
+pedestrian|The street is for pedestrians only.
+commute|I commute to work by train.
+infrastructure|The city invested in new infrastructure.
+overcrowded|The trains are overcrowded in the morning.
+magazine|I read a science magazine every month.
+television|Television is a popular form of entertainment.
+radio|He listens to the radio in the car.
+channel|This channel shows the news all day.
+programme|My favourite programme is on at eight.
+article|I read an article about healthy eating.
+editor|The editor corrected the mistakes.
+reporter|The reporter interviewed the mayor.
+propaganda|The film was used as propaganda.
+censorship|Censorship limits freedom of speech.
+viewer|The show has millions of viewers.
+podcast|I listen to a podcast on my way to work.
+website|The school has a new website.
+platform|Social media is a popular platform for news.
+viral|The video went viral overnight.
+influencer|The influencer promoted a new phone.
+sponsor|A local company will sponsor the event.
+commercial|The commercial lasted thirty seconds.
+coverage|The coverage of the match was excellent.
+slogan|The slogan is easy to remember.
+wealth|Wealth does not always bring happiness.
+interest|The bank pays interest on savings.
+deposit|I made a deposit at the bank.
+withdraw|You can withdraw cash at any machine.
+account|I opened a bank account last week.
+cashier|The cashier gave me my change.
+expense|Travel is the biggest expense.
+cheap|The tickets were cheap.
+luxury|The hotel offers luxury rooms.
+charge|There is no charge for parking.
+refund|I asked for a refund.
+fortune|He made a fortune from his business.
+bankrupt|The company went bankrupt.
+insurance|You need travel insurance.
+pension|He lives on his pension.
+wealthy|She comes from a wealthy family.
+credit|I paid by credit card.
+shopper|Shoppers love the sales in January.
+transaction|The transaction took only a minute.
+overspend|It is easy to overspend on holiday.
+marathon|She ran a marathon for charity.
+gymnasium|The gymnasium is open until ten.
+swimming|Swimming is good for your health.
+cycling|Cycling to work saves money.
+athletics|He competes in athletics.
+opponent|He beat his opponent in the final.
+defeat|The team suffered a heavy defeat.
+score|The final score was three to two.
+trophy|The captain lifted the trophy.
+medal|She won a gold medal.
+teammate|He passed the ball to his teammate.
+league|Our team is top of the league.
+fixture|The next fixture is on Saturday.
+practise|I practise English every day.
+stamina|Long-distance running needs stamina.
+enthusiasm|The students showed great enthusiasm.
+recreation|The park offers space for recreation.
+amateur|He is an amateur photographer.
+professional|She is a professional footballer.
+outdoor|I enjoy outdoor activities such as hiking.
+lightning|Lightning struck the tree.
+hurricane|The hurricane damaged many homes.
+tornado|A tornado hit the town last night.
+typhoon|The typhoon forced flights to be cancelled.
+drizzle|A light drizzle fell all morning.
+foggy|It was a foggy morning.
+windy|It is very windy today.
+temperate|The country has a temperate climate.
+tropical|They spent a week on a tropical island.
+monsoon|The monsoon brings heavy rain to the region.
+heatwave|The heatwave lasted a week.
+shower|A shower is expected this afternoon.
+overcast|The sky was overcast all day.
+scorching|It was a scorching afternoon.
+chilly|It gets chilly in the evening.
+snowfall|Heavy snowfall closed the school.
+sunrise|We watched the sunrise from the hill.
+sunset|The sunset over the sea was beautiful.
+umbrella|Take an umbrella; it may rain.
+weather|The weather was perfect for a picnic.
+phrase|Learn useful phrases for the speaking test.
+idiom|"Break a leg" is an idiom for good luck.
+spelling|Check your spelling before you submit.
+punctuation|Good punctuation makes your writing clear.
+syllable|The word "table" has two syllables.
+vowel|The letter "a" is a vowel.
+consonant|The letter "b" is a consonant.
+literate|Most adults in the country are literate.
+native|English is her native language.
+multilingual|Many people in the city are multilingual.
+interpreter|The interpreter translated the speech.
+communicate|It is easy to communicate by email.
+misunderstand|I did not want to misunderstand the question.
+explain|Can you explain what this word means?
+describe|Describe a place you enjoy visiting.
+pause|Take a short pause between sentences.
+volume|Please turn down the volume.
+dictionary|I looked the word up in a dictionary.
+proverb|There is a proverb that says practice makes perfect.
+literal|The literal meaning of the word is different.
+historic|The historic centre attracts many tourists.
+magnificent|The palace is magnificent.
+spectacular|The view from the tower is spectacular.
+charming|It is a charming village by the sea.
+cosy|The cafe was warm and cosy.
+vibrant|The city has a vibrant nightlife.
+scenic|We took the scenic route.
+tranquil|The garden is tranquil in the morning.
+lively|The market was lively and colourful.
+popular|The beach is popular with families.
+modern|The hotel has modern rooms.
+spacious|The flat is bright and spacious.
+stunning|The view was stunning.
+elegant|The hotel has an elegant dining room.
+ordinary|It was an ordinary day at work.
+unforgettable|It was an unforgettable trip.
+fascinating|The museum is fascinating.
+isolated|The village is isolated in winter.
+historical|The book gives a historical account of the war.
+attraction|The castle is the biggest tourist attraction in the town.
+mindset|A positive mindset helps you learn.
+depression|Depression affects many people.
+curiosity|Curiosity makes children want to learn.
+creativity|Art lessons develop creativity.
+patience|Learning a language takes patience.
+anger|He could not hide his anger.
+jealousy|Jealousy can harm friendships.
+happiness|Money does not always bring happiness.
+satisfaction|She felt great satisfaction after the exam.
+reaction|His reaction surprised us.
+perception|Our perception of risk can be wrong.
+subconscious|Dreams come from the subconscious mind.
+conscious|She was conscious of the noise.
+imagination|Children have a rich imagination.
+reflect|Take time to reflect on your progress.
+mental|Mental health is as important as physical health.
+cognitive|Cognitive skills improve with practice.
+stubborn|He is too stubborn to ask for help.
+optimistic|She is optimistic about the future.
+pessimistic|He felt pessimistic about the result.
+hypothesis|The hypothesis was tested in the experiment.
+astronomy|He enjoys astronomy and owns a telescope.
+telescope|We looked at the moon through a telescope.
+molecule|A water molecule has two hydrogen atoms.
+oxygen|Plants produce oxygen.
+particle|A tiny particle of dust was found.
+biology|She is studying biology at university.
+physics|Physics explains how things move.
+chemistry|Chemistry is my favourite subject.
+mathematics|Mathematics is taught to all students.
+equation|She solved the equation in two steps.
+formula|The formula is written on the board.
+measurement|The measurement was accurate.
+orbit|The satellite is in orbit around the Earth.
+universe|The universe is still expanding.
+genetic|The disease has a genetic cause.
+robot|A robot now does the dangerous work.
+nuclear|Nuclear power produces electricity.
+radiation|Too much radiation can be harmful.
+analysis|The analysis took two weeks.
+citizenship|She applied for citizenship.
+republic|France is a republic.
+monarchy|Britain is a monarchy.
+dictator|The dictator ruled for thirty years.
+opposition|The opposition criticised the plan.
+referendum|The country held a referendum on the issue.
+ballot|Voters mark their choice on the ballot.
+coalition|A coalition of three parties formed the government.
+administration|The administration announced new rules.
+bureaucracy|Too much bureaucracy slows down projects.
+ambassador|The ambassador met the president.
+council|The city council approved the plan.
+mayor|The mayor opened the new library.
+subsidy|Farmers receive a subsidy from the government.
