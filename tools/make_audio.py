@@ -1,78 +1,81 @@
-"""Pre-render audio with macOS `say` so playback does not depend on the
-visitor's browser speech engine (unreliable on iOS Safari).
+"""Pre-render audio with Kokoro (open-source neural TTS) so playback does not
+depend on the visitor's browser speech engine (unreliable on iOS Safari).
 
 Writes public/audio/{word,spell,sentence}/<slug>.mp3. Skips existing files;
-pass --all to redo everything.
+pass --all to redo everything, --shard i/n to run one slice of the words.
+
+Run with a Python 3.10+ that has `kokoro-onnx` and `soundfile` installed:
+  python tools/make_audio.py --model kokoro.onnx --voices voices.bin [--all]
+Model files: github.com/thewh1teagle/kokoro-onnx/releases (model-files-v1.0).
 """
-import json, subprocess, sys, tempfile, wave
-from concurrent.futures import ThreadPoolExecutor
+import argparse, json, subprocess, tempfile
 from pathlib import Path
+
+import numpy as np
+import soundfile as sf
+from kokoro_onnx import Kokoro
+
+ap = argparse.ArgumentParser()
+ap.add_argument("--model", required=True)
+ap.add_argument("--voices", required=True)
+ap.add_argument("--voice", default="am_michael")
+ap.add_argument("--all", action="store_true")
+ap.add_argument("--shard", default="0/1")
+args = ap.parse_args()
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "public" / "audio"
-VOICE = "Samantha"
-RATE = 22050
-LETTERS = {"a": "ay", "e": "ee", "i": "eye", "o": "oh", "u": "you"}
-FORCE = "--all" in sys.argv
-FORCE_SPELL = FORCE or "--spell" in sys.argv
+LANG = "en-us"
+SR = 24000
 tmp = Path(tempfile.mkdtemp())
+shard, shards = (int(x) for x in args.shard.split("/"))
+
+LETTER_NAMES = {
+    "a": "ay", "b": "bee", "c": "see", "d": "dee", "e": "ee", "f": "eff", "g": "jee",
+    "h": "aitch", "i": "eye", "j": "jay", "k": "kay", "l": "el", "m": "em", "n": "en",
+    "o": "oh", "p": "pee", "q": "cue", "r": "are", "s": "ess", "t": "tee", "u": "you",
+    "v": "vee", "w": "double you", "x": "ex", "y": "why", "z": "zee",
+}
+
+kokoro = Kokoro(args.model, args.voices)
 
 
-def say_wav(text, path, wpm=170):
-    subprocess.run(["say", "-v", VOICE, "-r", str(wpm), "-o", str(path),
-                    f"--data-format=LEI16@{RATE}", text], check=True)
+def speak(text, speed):
+    audio, _ = kokoro.create(text, voice=args.voice, speed=speed, lang=LANG)
+    return audio
 
 
-def to_mp3(wav, mp3):
+def trim(audio, pad=0.04, threshold=0.01):
+    idx = np.where(np.abs(audio) > threshold)[0]
+    if len(idx) == 0:
+        return audio
+    p = int(SR * pad)
+    return audio[max(idx[0] - p, 0): idx[-1] + p]
+
+
+def write_mp3(audio, mp3):
     mp3.parent.mkdir(parents=True, exist_ok=True)
+    wav = tmp / "x.wav"
+    sf.write(wav, audio, SR)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-ac", "1",
-                    "-b:a", "48k", str(mp3)], check=True)
+                    "-b:a", "56k", str(mp3)], check=True)
 
 
-def read_pcm(path):
-    with wave.open(str(path)) as w:
-        return w.readframes(w.getnframes())
-
-
-def write_pcm(path, pcm):
-    with wave.open(str(path), "wb") as w:
-        w.setnchannels(1); w.setsampwidth(2); w.setframerate(RATE)
-        w.writeframes(pcm)
-
+letters = {c: trim(speak(n, 0.85)) for c, n in LETTER_NAMES.items()}
+gap = np.zeros(int(SR * 0.45), dtype=np.float32)
 
 words = json.loads((ROOT / "data" / "words.json").read_text())
+mine = [w for i, w in enumerate(words) if i % shards == shard]
 
-# one clip per letter, reused for every spelling
-letter_pcm = {}
-for ch in "abcdefghijklmnopqrstuvwxyz":
-    p = tmp / f"letter_{ch}.wav"
-    say_wav(LETTERS.get(ch, ch.upper()), p, 140)
-    # trim the silence `say` leaves around each letter
-    q = tmp / f"letter_{ch}_t.wav"
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(p), "-af",
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
-                    str(q)], check=True)
-    letter_pcm[ch] = read_pcm(q)
-gap = b"\x00\x00" * int(RATE * 0.45)
-
-
-def build(w):
-    slug, word = w["slug"], w["word"]
-    jobs = []
-    wm = OUT / "word" / f"{slug}.mp3"
-    if FORCE or not wm.exists():
-        t = tmp / f"{slug}_w.wav"; say_wav(word, t, 150); to_mp3(t, wm)
-    sm = OUT / "spell" / f"{slug}.mp3"
-    if FORCE_SPELL or not sm.exists():
-        pcm = b"".join(letter_pcm[c] + gap for c in word.lower() if c in letter_pcm)
-        t = tmp / f"{slug}_s.wav"; write_pcm(t, pcm); to_mp3(t, sm)
-    em = OUT / "sentence" / f"{slug}.mp3"
-    if FORCE or not em.exists():
-        t = tmp / f"{slug}_e.wav"; say_wav(w["example"], t, 165); to_mp3(t, em)
-
-
-with ThreadPoolExecutor(6) as ex:
-    for i, _ in enumerate(ex.map(build, words), 1):
-        if i % 100 == 0 or i == len(words):
-            print(f"{i} / {len(words)}", flush=True)
+for n, w in enumerate(mine, 1):
+    slug = w["slug"]
+    wm, sm, em = (OUT / k / f"{slug}.mp3" for k in ("word", "spell", "sentence"))
+    if args.all or not wm.exists():
+        write_mp3(trim(speak(w["word"], 0.9)), wm)
+    if args.all or not sm.exists():
+        parts = [p for c in w["word"].lower() if c in letters for p in (letters[c], gap)]
+        write_mp3(np.concatenate(parts), sm)
+    if args.all or not em.exists():
+        write_mp3(trim(speak(w["example"], 0.95)), em)
+    if n % 50 == 0 or n == len(mine):
+        print(f"shard {shard}: {n} / {len(mine)}", flush=True)
