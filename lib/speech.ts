@@ -7,6 +7,7 @@ const LETTER_NAMES: Record<string, string> = {
 };
 
 let token = 0;
+let player: HTMLAudioElement | null = null;
 
 function canSpeak(): boolean {
   return typeof window !== "undefined" && "speechSynthesis" in window;
@@ -14,6 +15,7 @@ function canSpeak(): boolean {
 
 export function stopSpeech(): void {
   token++;
+  player?.pause();
   if (!canSpeak()) return;
   const synth = window.speechSynthesis;
   // iOS Safari drops the next utterance if cancel() runs right before speak().
@@ -94,3 +96,23 @@ export async function playVoice(slug: string, word: string): Promise<void> {
   await new Promise((r) => setTimeout(r, 400));
   await speakSpelling(word);
 }
+
+// Recorded clips (tools/make_audio.py) play through a single reused <audio>
+// element, which iOS allows when started from a tap. If the file is missing or
+// blocked, fall back to the browser voice.
+function playClip(kind: "word" | "spell" | "sentence", slug: string, fallback: () => Promise<void>): void {
+  stopSpeech();
+  if (typeof Audio === "undefined") {
+    void fallback();
+    return;
+  }
+  if (!player) player = new Audio();
+  const a = player;
+  a.onerror = () => void fallback();
+  a.src = `/audio/${kind}/${slug}.mp3`;
+  a.play().catch(() => void fallback());
+}
+
+export const playWord = (slug: string, word: string) => playClip("word", slug, () => speakWord(word));
+export const playSpelling = (slug: string, word: string) => playClip("spell", slug, () => speakSpelling(word));
+export const playSentence = (slug: string, sentence: string) => playClip("sentence", slug, () => speakWord(sentence));

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import type { Word } from "@/lib/words";
-import { playVoice, speakSpelling, speakWord, stopSpeech } from "@/lib/speech";
+import { playSpelling, playVoice, playWord, stopSpeech } from "@/lib/speech";
 
 type Props = {
   word: Word;
@@ -35,8 +35,8 @@ export default function Dictation({ word, onResult, onNext, actionLabel }: Props
     <section className="card">
       <h2>Write the word</h2>
       <div className="row">
-        <button onClick={() => speakWord(word.word)}>Play the word</button>
-        <button onClick={() => speakSpelling(word.word)}>Play the spelling</button>
+        <button onClick={() => playWord(word.slug, word.word)}>Play the word</button>
+        <button onClick={() => playSpelling(word.slug, word.word)}>Play the spelling</button>
         {word.clip && (
           <button onClick={() => playVoice(word.slug, word.word)}>Play voice clip</button>
         )}

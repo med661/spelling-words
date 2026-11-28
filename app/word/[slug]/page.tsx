@@ -42,7 +42,7 @@ export default async function WordPage({ params }: { params: Promise<{ slug: str
       </p>
       <p className="tip">Tip: {word.tip}</p>
 
-      <Example word={word.word} sentence={word.example} />
+      <Example word={word.word} slug={word.slug} sentence={word.example} />
 
       <video
         className="video"

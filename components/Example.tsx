@@ -1,6 +1,6 @@
 "use client";
 
-import { speakWord } from "@/lib/speech";
+import { playSentence } from "@/lib/speech";
 
 function highlight(sentence: string, word: string) {
   const w = word.toLowerCase();
@@ -24,12 +24,12 @@ function highlight(sentence: string, word: string) {
   );
 }
 
-export default function Example({ word, sentence }: { word: string; sentence: string }) {
+export default function Example({ word, slug, sentence }: { word: string; slug: string; sentence: string }) {
   return (
     <section className="example" aria-label="Example sentence">
       <h2>See it in a sentence</h2>
       <p className="sentence">{highlight(sentence, word)}</p>
-      <button onClick={() => speakWord(sentence)}>Play the sentence</button>
+      <button onClick={() => playSentence(slug, sentence)}>Play the sentence</button>
     </section>
   );
 }
