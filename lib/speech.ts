@@ -14,17 +14,49 @@ function canSpeak(): boolean {
 
 export function stopSpeech(): void {
   token++;
-  if (canSpeak()) window.speechSynthesis.cancel();
+  if (!canSpeak()) return;
+  const synth = window.speechSynthesis;
+  // iOS Safari drops the next utterance if cancel() runs right before speak().
+  if (synth.speaking || synth.pending) synth.cancel();
+}
+
+let cachedVoice: SpeechSynthesisVoice | null = null;
+
+function pickVoice(): SpeechSynthesisVoice | null {
+  if (cachedVoice) return cachedVoice;
+  const voices = window.speechSynthesis.getVoices();
+  cachedVoice =
+    voices.find((v) => v.lang === "en-US" && v.localService) ??
+    voices.find((v) => v.lang === "en-US") ??
+    voices.find((v) => v.lang.startsWith("en")) ??
+    null;
+  return cachedVoice;
+}
+
+if (typeof window !== "undefined" && "speechSynthesis" in window) {
+  window.speechSynthesis.addEventListener("voiceschanged", () => {
+    cachedVoice = null;
+  });
 }
 
 function say(text: string, rate: number): Promise<void> {
   return new Promise((resolve) => {
+    const synth = window.speechSynthesis;
     const u = new SpeechSynthesisUtterance(text);
     u.lang = "en-US";
+    const voice = pickVoice();
+    if (voice) u.voice = voice;
     u.rate = rate;
-    u.onend = () => resolve();
-    u.onerror = () => resolve();
-    window.speechSynthesis.speak(u);
+    // iOS sometimes never fires onend; do not hang the spelling loop.
+    const timer = setTimeout(resolve, 1500 + text.length * 120);
+    const done = () => {
+      clearTimeout(timer);
+      resolve();
+    };
+    u.onend = done;
+    u.onerror = done;
+    if (synth.paused) synth.resume();
+    synth.speak(u);
   });
 }
 
