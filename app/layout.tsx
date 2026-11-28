@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: { default: "IELTS Spell – IELTS spelling words by theme, with video and dictation", template: "%s | IELTS Spell" },
   description:
-    "Free IELTS spelling practice: hundreds of essential words in 26 themes with animated videos, pronunciation, dictation and tips for Listening, Reading, Writing and Speaking.",
+    "Free IELTS spelling practice: hundreds of essential words in 29 themes with animated videos, pronunciation, dictation and tips for Listening, Reading, Writing and Speaking.",
   openGraph: { title: "IELTS Spell", description: "Learn and practise IELTS spelling words by theme.", type: "website", siteName: "IELTS Spell" },
 };
 

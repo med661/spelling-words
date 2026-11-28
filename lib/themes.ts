@@ -2,7 +2,8 @@ export type ThemeId =
   | "band65" | "band7" | "family" | "technology" | "health" | "environment" | "education"
   | "work" | "travel" | "society" | "charts"
   | "food" | "housing" | "media" | "money" | "sport" | "arts" | "weather"
-  | "government" | "language" | "crime" | "science" | "animals" | "psychology" | "global" | "places";
+  | "government" | "language" | "crime" | "science" | "animals" | "psychology" | "global" | "places"
+  | "numbers" | "days" | "time";
 
 export type Theme = {
   id: ThemeId;
@@ -40,6 +41,9 @@ export const themes: Theme[] = [
   { id: "global", title: "Globalisation & Trade", icon: "🌐", blurb: "International business, trade and cooperation.", topics: ["Writing Task 2: global companies and local culture", "Reading: the effects of trade", "Speaking Part 3: the world economy"] },
   { id: "places", title: "People & Places", icon: "📍", blurb: "Adjectives for describing a person, a place or an event.", topics: ["Speaking Part 2: describe a place you visited", "Speaking Part 2: describe a memorable event", "Listening Section 2: a tour guide talk"] },
   { id: "government", title: "Government & Politics", icon: "🏛️", blurb: "Laws, leaders, elections and how countries are run.", topics: ["Writing Task 2: what governments should spend on", "Speaking Part 3: politics and young people", "Reading: how a political system developed"] },
+  { id: "numbers", title: "Numbers", icon: "🔢", blurb: "Numbers, fractions and amounts that are easy to misspell.", topics: ["Listening: numbers, prices and phone numbers", "Writing Task 1: figures, fractions and percentages", "Reading: dates and statistics"] },
+  { id: "days", title: "Days & Months", icon: "📅", blurb: "Days of the week, months and everyday time words.", topics: ["Listening: dates, bookings and timetables", "Speaking Part 1: your daily routine", "Writing Task 1: trends over months"] },
+  { id: "time", title: "Time", icon: "⏰", blurb: "Hours, periods, frequency and time expressions.", topics: ["Writing Task 1: time periods and trends", "Speaking Part 2: a time you were busy", "Listening: schedules and appointments"] },
 ];
 
 export function getTheme(id: string) {
