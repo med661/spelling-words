@@ -20,7 +20,7 @@ export default function Home() {
     const s = q.trim().toLowerCase();
     return words
       .map((w, i) => ({ w, n: i + 1 }))
-      .filter(({ w }) => (filter === "all" ? true : filter === "voiced" ? w.voiced : w.theme === filter))
+      .filter(({ w }) => (filter === "all" ? true : filter === "voiced" ? w.voiced || w.theme === "vowels" : w.theme === filter))
       .filter(({ w }) => !s || w.slug.includes(s) || w.meaning.toLowerCase().includes(s));
   }, [q, filter]);
 
